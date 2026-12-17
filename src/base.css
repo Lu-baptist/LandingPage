@@ -1,0 +1,14 @@
+/* Ponto de partida igual em todos os navegadores. Fica numa camada para o site.css sempre ganhar. */
+@layer base {
+  *, ::before, ::after { box-sizing: border-box; margin: 0; padding: 0; border: 0 solid; }
+  html { font-size: 16px; line-height: 1.5; -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+  img, svg { display: block; vertical-align: middle; }
+  img { max-width: 100%; height: auto; }
+  a { color: inherit; text-decoration: inherit; }
+  b { font-weight: bolder; }
+  button, textarea { font: inherit; letter-spacing: inherit; color: inherit; background: transparent; border-radius: 0; }
+  button { appearance: button; }
+  textarea { resize: vertical; }
+  ::placeholder { opacity: 1; }
+  [hidden] { display: none !important; }
+}
